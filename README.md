@@ -1,0 +1,1 @@
+The original data serves as sample data, including images of 11 types of symbols and their corresponding categories. The 11 categories consist of straightness, flatness, roundness, cylindricity, line profile, surface profile, parallelism, perpendicularity, angularity, position, and concentricity/coaxiality. Each sample is saved in two resolution sizes: 8×8 and 16×16.
